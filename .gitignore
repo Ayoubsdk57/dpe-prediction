@@ -1,0 +1,11 @@
+# Environnement Python : chacun le recrée avec requirements.txt
+.venv/
+__pycache__/
+
+# Données : trop lourdes pour GitHub, on les retélécharge
+data/raw/*
+data/processed/*
+!data/**/.gitkeep
+
+# Secrets : jamais sur GitHub
+.env
