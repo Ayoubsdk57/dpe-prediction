@@ -9,7 +9,7 @@ from pathlib import Path
 
 import pandas as pd
 
-BASE = Path(__file__).parent.parent / "data" / "processed" / "dpe.db"
+BASE = Path(__file__).parent.parent / "data" / "dpe.db"
 
 requete = Path(sys.argv[1]).read_text(encoding="utf-8")
 connexion = sqlite3.connect(BASE)

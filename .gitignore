@@ -9,3 +9,6 @@ data/processed/*
 
 # Secrets : jamais sur GitHub
 .env
+
+# Base SQLite : se recrée avec src/base.py
+data/*.db

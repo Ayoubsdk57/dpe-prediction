@@ -7,7 +7,7 @@ import pandas as pd
 
 PROJET = Path(__file__).parent.parent
 CSV = PROJET / "data" / "raw" / "dpe_maisons_95.csv"
-BASE = PROJET / "data" / "processed" / "dpe.db"
+BASE = PROJET / "data" / "dpe.db"
 SCHEMA = PROJET / "sql" / "schema.sql"
 
 if __name__ == "__main__":
